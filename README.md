@@ -1,7 +1,7 @@
-Mən Tamerlan. Data analitika ilə məşğulam, əsasən satış və iadə dataları, eləcə də gündəlik hesabatların hazırlanması üzərində işləyirəm.
+I'm Tamerlan. I work in data analytics, mostly on sales and product return data, as well as daily reporting.
 
-İstifadə etdiyim alətlər: SQL (Oracle 12c), Python (Pandas), Excel və Power BI.
+Tools I use: SQL (Oracle 12c), Python (Pandas), Excel, and Power BI.
 
-Layihələrim:
-- [electronics-sales-product-return-analysis](https://github.com/ttamerlan98/electronics-sales-product-return-analysis) (elektronika satışları və iadə olunan məhsulların təhlili)
-- [axin-data-analytics](https://github.com/ttamerlan98/axin-data-analytics) (data analitika layihəm)
+Projects:
+- [electronics-sales-product-return-analysis](https://github.com/ttamerlan98/electronics-sales-product-return-analysis) (analysis of electronics sales and returned products)
+- [axin-data-analytics](https://github.com/ttamerlan98/axin-data-analytics) (data analytics project)
