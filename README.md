@@ -1,20 +1,26 @@
-# Tamerlan
+# Tamerlan Huseynzade
 
-Data analytics, mostly retail sales and returns. Most of my day goes into checking payment records against 1C and writing Oracle SQL or Pandas scripts for regular reports.
+Retail operations and data analytics. Most of my hands-on work involves checking sales and return records, reconciling Excel files with 1C exports, and turning regular reports into cleaner Oracle SQL or Python/Pandas queries.
 
-### Data analysis
-- [olist-ecommerce-end-to-end-analytics](https://github.com/ttamerlan98/olist-ecommerce-end-to-end-analytics) - public Olist order data (SQLite, Python, Excel).
-- [Electronics_Sales_Return_Analysis](https://github.com/ttamerlan98/Electronics_Sales_Return_Analysis) - Baku electronics sales & returns on synthetic data.
-- [Elektronika-Satis-Geriqaytarma-Analizi](https://github.com/ttamerlan98/Elektronika-Satis-Geriqaytarma-Analizi) - similar returns analysis, this one in Azerbaijani with SQL queries and an Excel report.
+My recent work is mostly around:
 
-### Tools & web
-- [Datalens-Excel-Analyzer](https://github.com/ttamerlan98/Datalens-Excel-Analyzer) - local FastAPI app for profiling, cleaning and reconciling Excel/CSV files.
-- [rahuquq.github.io](https://github.com/ttamerlan98/rahuquq.github.io) - site for R&A Law Office (Next.js).
+- Oracle SQL and SQLite for sales, payment, branch and return reports
+- Excel workbooks and CSV checks for reconciliation and month-end summaries
+- Python/Pandas for repeatable cleaning, validation and small analysis jobs
+- A little Unity and Blender work from earlier game projects
 
-### Practice
-Study notes and small exercises I keep around:
-- [SqlData_Analytics_Practice](https://github.com/ttamerlan98/SqlData_Analytics_Practice)
-- [Python_Pandas_Practice](https://github.com/ttamerlan98/Python_Pandas_Practice)
-- [Excel_Data_Analytics_Practice](https://github.com/ttamerlan98/Excel_Data_Analytics_Practice)
+### Selected projects
 
-([Gravity_Pong](https://github.com/ttamerlan98/Gravity_Pong) is still empty, haven't pushed the code yet.)
+- [Olist end-to-end analytics](https://github.com/ttamerlan98/olist-ecommerce-end-to-end-analytics) - public order data cleaned in SQLite, analyzed in Python and summarized in Excel/PDF.
+- [Electronics sales and returns](https://github.com/ttamerlan98/Electronics_Sales_Return_Analysis) - synthetic retail dataset with Oracle-style SQL, Python calculations and branch/category charts.
+- [Elektronika satış və iadə təhlili](https://github.com/ttamerlan98/Elektronika-Satis-Geriqaytarma-Analizi) - 5,000 synthetic transactions, Azerbaijani reporting and an Excel management workbook.
+- [Datalens Excel Analyzer](https://github.com/ttamerlan98/Datalens-Excel-Analyzer) - local FastAPI app for looking through, cleaning and reconciling Excel/CSV files.
+
+### Practice and unfinished work
+
+- [SQL analytics practice](https://github.com/ttamerlan98/SqlData_Analytics_Practice) - joins, CTEs, windows and café mini-cases on SQLite.
+- [Python/Pandas practice](https://github.com/ttamerlan98/Python_Pandas_Practice) - Python basics and two small notebook projects.
+- [Excel analytics practice](https://github.com/ttamerlan98/Excel_Data_Analytics_Practice) - cleaning, lookups, SUMIFS and a sales-versus-budget case.
+- [Gravity Pong](https://github.com/ttamerlan98/Gravity_Pong) - source upload is still pending; only the repo setup is here for now.
+
+The older game repositories are kept as they are. Their code and commit history are separate from the data analytics work above.
